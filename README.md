@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm San Diego Cetaj 👋
 
-<!--
-**Sandiegoctj/Sandiegoctj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Property & Revenue Manager | Automation Engineer**
 
-Here are some ideas to get you started:
+I build smart automations to streamline hospitality operations — from guest communication to revenue management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🇩🇪 Deutsch
+
+Ich bin Property & Revenue Manager und entwickle Automatisierungslösungen für die Kurzzeitvermietung. Mein Fokus liegt auf effizienter Gästekommunikation, Prozessoptimierung und der Verbindung moderner Tools zu nahtlosen Workflows.
+
+### 🇬🇧 English
+
+I'm a Property & Revenue Manager building automation solutions for short-term rental operations. My focus is on efficient guest communication, process optimization, and connecting modern tools into seamless workflows.
+
+---
+
+## Tech Stack
+
+| Category | Tools |
+|---|---|
+| **Automation** | n8n, Webhooks, REST APIs |
+| **Property Management** | Guesty (PMS) |
+| **Communication** | WhatsApp Business Cloud API |
+| **Backend** | Supabase, OAuth2 |
+| **Languages** | JavaScript, JSON |
+
+## What I'm Working On
+
+- Automating guest communication workflows with n8n & WhatsApp Business
+- Building escalation systems for property management teams
+- Integrating Guesty API with custom automation pipelines
+- Optimizing revenue management processes
+
+## Contact
+
+- **GitHub:** [sandiegocetaj](https://github.com/sandiegocetaj)
+
+---
+
+<sub>Built with dedication and a lot of automation.</sub>
